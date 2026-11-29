@@ -44,3 +44,4 @@ copyleft would make every use this README recommends a violation. See
 
 ---
 If it earned its keep, [coffee is appreciated](https://buymeacoffee.com/42piratas). ☕
+<!-- queue validation 1795992651 -->
